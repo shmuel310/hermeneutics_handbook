@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>V.5: Deterministic Floor Scoring, Downstream Applications & Whole-Canon Scaling | Hermeneutica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/handbook.css">
+</head>
+<body data-active-lang="en" data-page-id="page_33">
+
+  <div class="pill-nav-wrapper">
+    <header class="halcyon-pill-nav" role="navigation" aria-label="Primary Handbook Navigation">
+      <a href="../index.html" class="brand-link">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Hermeneutica</span>
+      </a>
+
+      <nav class="nav-center-links">
+        <a href="../index.html" class="nav-item-link">
+          <span data-lang="en">Overview</span>
+          <span data-lang="zh">總論</span>
+        </a>
+
+        <div class="nav-dropdown-group">
+          <a href="../part1/index.html" class="nav-item-link">
+            <span data-lang="en">I · History ▾</span>
+            <span data-lang="zh">一 · 歷史 ▾</span>
+          </a>
+          <div class="nav-mega-menu">
+            <div class="mega-menu-header">
+              <span data-lang="en">PART I · HISTORICAL DEVELOPMENT (8 CHAPTERS)</span>
+              <span data-lang="zh">第一部 · 聖經詮釋學之歷史演進（共 8 章）</span>
+            </div>
+            <a href="../part1/index.html" class="mega-menu-link"><span class="mega-menu-num">02</span><span><span data-lang="en">Part I Intro: Historiography</span><span data-lang="zh">第一部導論：詮釋史學總覽</span></span></a>
+            <a href="../part1/epoch-1-inner-biblical-second-temple.html" class="mega-menu-link"><span class="mega-menu-num">03</span><span><span data-lang="en">Epoch 1 · Second Temple &amp; LXX/Targum</span><span data-lang="zh">時期一 · 聖經內部與第二聖殿釋經</span></span></a>
+            <a href="../part1/epoch-2-patristic-alexandria-antioch.html" class="mega-menu-link"><span class="mega-menu-num">04</span><span><span data-lang="en">Epoch 2 · Patristic: Alexandria &amp; Antioch</span><span data-lang="zh">時期二 · 教父時期：亞歷山大與安提阿</span></span></a>
+            <a href="../part1/epoch-3-medieval-quadriga-rabbinic.html" class="mega-menu-link"><span class="mega-menu-num">05</span><span><span data-lang="en">Epoch 3 · Medieval Quadriga &amp; Rabbinics</span><span data-lang="zh">時期三 · 中世紀四重解經與拉比傳統</span></span></a>
+            <a href="../part1/epoch-4-reformation-grammatico-historical.html" class="mega-menu-link"><span class="mega-menu-num">06</span><span><span data-lang="en">Epoch 4 · Reformation &amp; Confessional Era</span><span data-lang="zh">時期四 · 宗教改革與文法歷史解經</span></span></a>
+            <a href="../part1/epoch-5-enlightenment-philosophical.html" class="mega-menu-link"><span class="mega-menu-num">07</span><span><span data-lang="en">Epoch 5 · Historical Criticism &amp; Gadamer/Ricoeur</span><span data-lang="zh">時期五 · 歷史批判與哲學詮釋學</span></span></a>
+            <a href="../part1/epoch-6-linguistic-discourse-canonical.html" class="mega-menu-link"><span class="mega-menu-num">08</span><span><span data-lang="en">Epoch 6 · Linguistic, Discourse &amp; Canonical</span><span data-lang="zh">時期六 · 現代語言、語篇與正典轉向</span></span></a>
+            <a href="../part1/epoch-7-contemporary-integrated-exegesis.html" class="mega-menu-link"><span class="mega-menu-num">09</span><span><span data-lang="en">Epoch 7 · Contemporary Integrated Exegesis</span><span data-lang="zh">時期七 · 當代整合神學釋經</span></span></a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown-group">
+          <a href="../part2/index.html" class="nav-item-link">
+            <span data-lang="en">II · 6 Pillars ▾</span>
+            <span data-lang="zh">二 · 六支柱 ▾</span>
+          </a>
+          <div class="nav-mega-menu">
+            <div class="mega-menu-header">
+              <span data-lang="en">PART II · SIX-PILLAR EXEGETICAL METHOD (7 CHAPTERS)</span>
+              <span data-lang="zh">第二部 · 六大釋經方法論支柱（共 7 章）</span>
+            </div>
+            <a href="../part2/index.html" class="mega-menu-link"><span class="mega-menu-num">10</span><span><span data-lang="en">Part II Intro: Hierarchy of Evidence</span><span data-lang="zh">第二部導論：證據階層與方法總綱</span></span></a>
+            <a href="../part2/pillar-1-macro-literary-discourse.html" class="mega-menu-link"><span class="mega-menu-num">11</span><span><span data-lang="en">Pillar 1 · Macro-Literary Architecture</span><span data-lang="zh">支柱一 · 書卷宏觀文學結構與語篇</span></span></a>
+            <a href="../part2/pillar-2-syntax-verbal-aspect.html" class="mega-menu-link"><span class="mega-menu-num">12</span><span><span data-lang="en">Pillar 2 · Original-Language Syntax &amp; Aspect</span><span data-lang="zh">支柱二 · 原文句法與動詞體貌</span></span></a>
+            <a href="../part2/pillar-3-intertextuality-vorlage.html" class="mega-menu-link"><span class="mega-menu-num">13</span><span><span data-lang="en">Pillar 3 · Textual Criticism &amp; Intertextuality</span><span data-lang="zh">支柱三 · 文本批判、底本與經文互涉</span></span></a>
+            <a href="../part2/pillar-4-historical-comparative-horizons.html" class="mega-menu-link"><span class="mega-menu-num">14</span><span><span data-lang="en">Pillar 4 · ANE, Second Temple &amp; Greco-Roman</span><span data-lang="zh">支柱四 · 古近東、第二聖殿與希羅處境</span></span></a>
+            <a href="../part2/pillar-5-exegetical-fallacies-verification.html" class="mega-menu-link"><span class="mega-menu-num">15</span><span><span data-lang="en">Pillar 5 · Carson Fallacies &amp; Epistemic Audit</span><span data-lang="zh">支柱五 · 釋經謬誤診斷與證據檢證</span></span></a>
+            <a href="../part2/pillar-6-pericopal-theology-synthesis.html" class="mega-menu-link"><span class="mega-menu-num">16</span><span><span data-lang="en">Pillar 6 · Pericopal Theology &amp; Big Idea</span><span data-lang="zh">支柱六 · 段落神學與統一神學命題</span></span></a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown-group">
+          <a href="../part3/index.html" class="nav-item-link">
+            <span data-lang="en">III · Genres ▾</span>
+            <span data-lang="zh">三 · 文體 ▾</span>
+          </a>
+          <div class="nav-mega-menu">
+            <div class="mega-menu-header">
+              <span data-lang="en">PART III · GENRE PROTOCOLS (4 CHAPTERS)</span>
+              <span data-lang="zh">第三部 · 正典文體釋經準則（共 4 章）</span>
+            </div>
+            <a href="../part3/index.html" class="mega-menu-link"><span class="mega-menu-num">17</span><span><span data-lang="en">Part III Intro: Genre Competence</span><span data-lang="zh">第三部導論：正典文體詮釋總覽</span></span></a>
+            <a href="../part3/torah-law-and-narrative.html" class="mega-menu-link"><span class="mega-menu-num">18</span><span><span data-lang="en">Genre 1 · Torah Law &amp; Biblical Narrative</span><span data-lang="zh">文體一 · 聖約律法與聖經敘事學</span></span></a>
+            <a href="../part3/poetry-wisdom-and-prophecy.html" class="mega-menu-link"><span class="mega-menu-num">19</span><span><span data-lang="en">Genre 2 · Poetry, Wisdom &amp; Prophecy</span><span data-lang="zh">文體二 · 詩歌、智慧文學與先知神諭</span></span></a>
+            <a href="../part3/epistles-rhetoric-and-apocalyptic.html" class="mega-menu-link"><span class="mega-menu-num">20</span><span><span data-lang="en">Genre 3 · Epistles, Rhetoric &amp; Apocalyptic</span><span data-lang="zh">文體三 · 新約書信修辭與啟示文學</span></span></a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown-group">
+          <a href="../part4/index.html" class="nav-item-link">
+            <span data-lang="en">IV · Digital Humanities ▾</span>
+            <span data-lang="zh">四 · 數位人文導論 ▾</span>
+          </a>
+          <div class="nav-mega-menu">
+            <div class="mega-menu-header">
+              <span data-lang="en">PART IV · DIGITAL HUMANITIES (7 CHAPTERS)</span>
+              <span data-lang="zh">第四部 · 數位人文導論（共 7 章）</span>
+            </div>
+            <a href="../part4/index.html" class="mega-menu-link"><span class="mega-menu-num">21</span><span><span data-lang="en">Part IV Intro: Digital Humanities</span><span data-lang="zh">第四部導論：數位人文導論總覽</span></span></a>
+            <a href="../part4/ch1-ai-foundations-vectors.html" class="mega-menu-link"><span class="mega-menu-num">22</span><span><span data-lang="en">IV.1 · AI Foundations, LLMs &amp; Vectors</span><span data-lang="zh">IV.1 · AI 基礎、大型語言模型與向量空間</span></span></a>
+            <a href="../part4/ch2-agents-tools-react.html" class="mega-menu-link"><span class="mega-menu-num">23</span><span><span data-lang="en">IV.2 · Agents, Tools &amp; the ReAct Loop</span><span data-lang="zh">IV.2 · AI 代理、工具呼叫與 ReAct 循環</span></span></a>
+            <a href="../part4/ch3-agent-skills-methodology.html" class="mega-menu-link"><span class="mega-menu-num">24</span><span><span data-lang="en">IV.3 · Encoding Method as Agent Skills</span><span data-lang="zh">IV.3 · 將釋經方法論編碼為代理技能</span></span></a>
+            <a href="../part4/ch4-digital-corpora-knowledge-graphs.html" class="mega-menu-link"><span class="mega-menu-num">25</span><span><span data-lang="en">IV.4 · Digital Corpora &amp; Knowledge Graphs</span><span data-lang="zh">IV.4 · 數位原典標註與知識圖譜建構</span></span></a>
+            <a href="../part4/ch5-computational-text-analysis.html" class="mega-menu-link"><span class="mega-menu-num">26</span><span><span data-lang="en">IV.5 · Computational Text Analysis</span><span data-lang="zh">IV.5 · 計算文本分析（KWIC/搭配/對勘）</span></span></a>
+            <a href="../part4/ch6-multi-agent-peer-review.html" class="mega-menu-link"><span class="mega-menu-num">27</span><span><span data-lang="en">IV.6 · Multi-Agent Research &amp; Peer Review</span><span data-lang="zh">IV.6 · 多代理協作研究與自動同儕審查</span></span></a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown-group">
+          <a href="../part5/index.html" class="nav-item-link active">
+            <span data-lang="en">V · Digital Hermeneutics ▾</span>
+            <span data-lang="zh">五 · 數位詮釋學 ▾</span>
+          </a>
+          <div class="nav-mega-menu">
+            <div class="mega-menu-header">
+              <span data-lang="en">PART V · DIGITAL HERMENEUTICS (6 CHAPTERS)</span>
+              <span data-lang="zh">第五部 · 數位詮釋學（共 6 章）</span>
+            </div>
+            <a href="../part5/index.html" class="mega-menu-link"><span class="mega-menu-num">28</span><span><span data-lang="en">Part V Intro: Digital Hermeneutics</span><span data-lang="zh">第五部導論：數位詮釋學總覽</span></span></a>
+            <a href="../part5/ch1-epistemic-crisis-adoption.html" class="mega-menu-link"><span class="mega-menu-num">29</span><span><span data-lang="en">V.1 · Epistemic Crisis &amp; 5 Adoption Stages</span><span data-lang="zh">V.1 · 認識論危機與 AI 採用五階演進</span></span></a>
+            <a href="../part5/ch2-two-hands-llm-wiki.html" class="mega-menu-link"><span class="mega-menu-num">30</span><span><span data-lang="en">V.2 · Two Hands &amp; 6-Tier LLM Wiki (L0–L5)</span><span data-lang="zh">V.2 · 雙手一心與六層複利 LLM 維基</span></span></a>
+            <a href="../part5/ch3-disciplinary-council-carson-gate.html" class="mega-menu-link"><span class="mega-menu-num">31</span><span><span data-lang="en">V.3 · 12+1 Council &amp; Carson Integrity Gate</span><span data-lang="zh">V.3 · 12+1 學科議會與卡森誠信閘門</span></span></a>
+            <a href="../part5/ch4-evidentiary-engine-swarm.html" class="mega-menu-link"><span class="mega-menu-num">32</span><span><span data-lang="en">V.4 · Evidentiary Engine &amp; 10-Role Swarm</span><span data-lang="zh">V.4 · 原典證據引擎與十角自主蜂群</span></span></a>
+            <a href="../part5/ch5-floor-scoring-downstream-scaling.html" class="mega-menu-link"><span class="mega-menu-num">33</span><span><span data-lang="en">V.5 · Floor Scoring, Downstream &amp; Scaling</span><span data-lang="zh">V.5 · 硬底線評分、下游應用與全正典擴展</span></span></a>
+          </div>
+        </div>
+
+        <a href="../dictionary.html" class="nav-item-link">
+          <span data-lang="en">Dictionary</span>
+          <span data-lang="zh">詞典</span>
+        </a>
+      </nav>
+
+      <div class="nav-right-actions">
+        <button type="button" id="lang-toggle-btn" class="lang-pill-btn" aria-label="Switch Language between English and Traditional Chinese">
+          <span id="lang-toggle-label">繁體中文 · ZH</span>
+          <span class="lang-badge-dot">⇄</span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Asymmetric Halcyon Hero Section -->
+  <section class="hero-container">
+    <div class="hero-left">
+      <div class="eyebrow-pill">
+        <span class="eyebrow-dot"></span>
+        <span data-lang="en">33 · PART V · DIGITAL HERMENEUTICS · V.5</span>
+        <span data-lang="zh">33 · 第五部 · 數位詮釋學 · V.5</span>
+        <span class="difficulty-badge level-advanced">
+          <span data-lang="en">Advanced</span>
+          <span data-lang="zh">高階架構</span>
+        </span>
+      </div>
+
+      <h1 class="display-headline">
+        <span data-lang="en">Deterministic Floor Scoring, <span class="tone-muted">Downstream Pipelines &amp; Whole-Canon Scaling.</span></span>
+        <span data-lang="zh">確定性硬底線評分、<span class="tone-muted">解耦下游應用生態與全正典 66 卷擴展</span></span>
+      </h1>
+
+      <p class="hero-lead">
+        <span data-lang="en">Defeating LLM grading inflation through programmatic AST floor caps, decoupling academic exegesis from pastoral and doctoral generation, and scaling verifiable knowledge across all 66 books of Scripture.</span>
+        <span data-lang="zh">以程式化 AST 硬底線封頂克制模型評分膨脹，將學術釋經與講道、查經、論文及書評徹底解耦，並繪製覆蓋全本 66 卷聖經的擴展路線圖。</span>
+      </p>
+
+      <div class="hero-cta-row">
+        <a href="#sec-01-hard-floor-rule" class="btn-pill-dark">
+          <span data-lang="en">Begin Reading Chapter ↓</span>
+          <span data-lang="zh">開始閱讀專章內容 ↓</span>
+        </a>
+        <a href="#footnotes-apparatus" class="btn-pill-light">
+          <span data-lang="en">3 SBL Footnotes</span>
+          <span data-lang="zh">3 則學術腳註檢索</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="halcyon-window-frame">
+        <div class="window-dots-bar">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <span style="font-family: var(--font-mono); font-size: 0.65rem; color: var(--ink-subtle); letter-spacing: 0.08em;">SEMINARY EDITION · SBL 2ND ED.</span>
+        </div>
+
+        <div class="window-status-card">
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 0.66rem; font-weight: 600; color: var(--emerald-accent); letter-spacing: 0.07em; margin-bottom: 0.25rem;">
+              <span data-lang="en">CHAPTER V.5 · VERIFICATION & SCALING</span>
+              <span data-lang="zh">第 V.5 章 · 品質防線與全正典</span>
+            </div>
+            <div style="font-family: var(--font-display); font-size: 0.96rem; font-weight: 700; color: var(--ink-primary);">
+              <span data-lang="en">Hard Floor Cap Rule · 4 Downstream Agents · 66 Books</span>
+              <span data-lang="zh">硬底線封頂規則 · 四大下游代理 · 66 卷藍圖</span>
+            </div>
+          </div>
+          <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true" style="flex-shrink:0;">
+            <circle cx="21" cy="21" r="17" stroke="#E4EAE6" stroke-width="3.5"/>
+            <path d="M21 4 A17 17 0 1 1 6.5 29.8" stroke="#1D4335" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="21" cy="21" r="5" fill="#1D4335"/>
+          </svg>
+        </div>
+
+        <div class="window-metrics-grid">
+          <div class="window-metric-box">
+            <div style="font-family: var(--font-mono); font-size: 0.64rem; color: var(--ink-subtle); letter-spacing: 0.06em;">
+              <span data-lang="en">PASS CRITERION</span>
+              <span data-lang="zh">金標通過門檻</span>
+            </div>
+            <div class="metric-value">≥ 85.0</div>
+            <div style="font-family: var(--font-display); font-size: 0.74rem; color: var(--ink-muted);">
+              <span data-lang="en">All 6 pillars ≥ 50% weight & zero active floor caps</span>
+              <span data-lang="zh">六支柱皆 ≥ 50% 權重且零觸發封頂</span>
+            </div>
+          </div>
+          <div class="window-metric-box">
+            <div style="font-family: var(--font-mono); font-size: 0.64rem; color: var(--ink-subtle); letter-spacing: 0.06em;">
+              <span data-lang="en">INTERACTIVE LAB</span>
+              <span data-lang="zh">內嵌互動實驗室</span>
+            </div>
+            <div class="metric-value">Lab 04B</div>
+            <div style="font-family: var(--font-display); font-size: 0.74rem; color: var(--ink-muted);">
+              <span data-lang="en">Hard Floor Cap & Matt 2:13–15 Pilot Simulator</span>
+              <span data-lang="zh">硬底線封頂與太 2:13–15 試點模擬器</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Two-Column Reader Workspace (Exact Parts I-III Structure) -->
+  <div class="reader-layout">
+    <aside class="reader-sidebar" aria-label="Chapter Table of Contents">
+      <div class="sidebar-group-title">
+        <span data-lang="en">IN THIS CHAPTER (01–03)</span>
+        <span data-lang="zh">本章節次導覽 (01–03)</span>
+      </div>
+      <ul class="sidebar-nav-list">
+        <li><a href="#sec-01-hard-floor-rule" class="sidebar-nav-link" data-sec-target="sec-01-hard-floor-rule"><span class="sidebar-nav-num">01</span><span><span data-lang="en">Hard Floor Cap Simulator</span><span data-lang="zh">硬底線封頂規則模擬器</span></span></a></li>
+        <li><a href="#sec-02-downstream-applications" class="sidebar-nav-link" data-sec-target="sec-02-downstream-applications"><span class="sidebar-nav-num">02</span><span><span data-lang="en">Decoupled Downstream Apps</span><span data-lang="zh">解耦下游應用生態</span></span></a></li>
+        <li><a href="#sec-03-whole-canon-scaling" class="sidebar-nav-link" data-sec-target="sec-03-whole-canon-scaling"><span class="sidebar-nav-num">03</span><span><span data-lang="en">Whole-Canon 66-Book Roadmap</span><span data-lang="zh">全正典 66 卷擴展藍圖</span></span></a></li>
+        <li><a href="#footnotes-apparatus" class="sidebar-nav-link"><span class="sidebar-nav-num">FN</span><span><span data-lang="en">SBL Footnotes (3)</span><span data-lang="zh">學術腳註與文獻 (3)</span></span></a></li>
+      </ul>
+
+      <div class="sidebar-group-title" style="margin-top: 1.4rem;">
+        <span data-lang="en">COMPENDIUM DIRECTORY (34 CHS)</span>
+        <span data-lang="zh">全典籍三十四章總目錄</span>
+      </div>
+      <ul class="sidebar-nav-list">
+        <li><a href="../index.html" class="sidebar-nav-link"><span class="sidebar-nav-num">01</span><span><span data-lang="en">Master Overview &amp; Epistemology</span><span data-lang="zh">詮釋學總論與認識論基礎</span></span></a></li><li><a href="../part1/index.html" class="sidebar-nav-link"><span class="sidebar-nav-num">02</span><span><span data-lang="en">Part I Intro: Historiography</span><span data-lang="zh">第一部導論：詮釋史學總覽</span></span></a></li><li><a href="../part1/epoch-1-inner-biblical-second-temple.html" class="sidebar-nav-link"><span class="sidebar-nav-num">03</span><span><span data-lang="en">Epoch 1 · Second Temple &amp; LXX/Targum</span><span data-lang="zh">時期一 · 聖經內部與第二聖殿釋經</span></span></a></li><li><a href="../part1/epoch-2-patristic-alexandria-antioch.html" class="sidebar-nav-link"><span class="sidebar-nav-num">04</span><span><span data-lang="en">Epoch 2 · Patristic: Alexandria &amp; Antioch</span><span data-lang="zh">時期二 · 教父時期：亞歷山大與安提阿</span></span></a></li><li><a href="../part1/epoch-3-medieval-quadriga-rabbinic.html" class="sidebar-nav-link"><span class="sidebar-nav-num">05</span><span><span data-lang="en">Epoch 3 · Medieval Quadriga &amp; Rabbinics</span><span data-lang="zh">時期三 · 中世紀四重解經與拉比傳統</span></span></a></li><li><a href="../part1/epoch-4-reformation-grammatico-historical.html" class="sidebar-nav-link"><span class="sidebar-nav-num">06</span><span><span data-lang="en">Epoch 4 · Reformation &amp; Confessional Era</span><span data-lang="zh">時期四 · 宗教改革與文法歷史解經</span></span></a></li><li><a href="../part1/epoch-5-enlightenment-philosophical.html" class="sidebar-nav-link"><span class="sidebar-nav-num">07</span><span><span data-lang="en">Epoch 5 · Historical Criticism &amp; Gadamer/Ricoeur</span><span data-lang="zh">時期五 · 歷史批判與哲學詮釋學</span></span></a></li><li><a href="../part1/epoch-6-linguistic-discourse-canonical.html" class="sidebar-nav-link"><span class="sidebar-nav-num">08</span><span><span data-lang="en">Epoch 6 · Linguistics, Aspect &amp; Canonical Turn</span><span data-lang="zh">時期六 · 現代語言學、語篇與正典轉向</span></span></a></li><li><a href="../part1/epoch-7-contemporary-integrated-exegesis.html" class="sidebar-nav-link"><span class="sidebar-nav-num">09</span><span><span data-lang="en">Epoch 7 · Contemporary Integrated Exegesis</span><span data-lang="zh">時期七 · 當代整合神學釋經與認識論控管</span></span></a></li><li><a href="../part2/index.html" class="sidebar-nav-link"><span class="sidebar-nav-num">10</span><span><span data-lang="en">Part II Intro: Six-Pillar Architecture</span><span data-lang="zh">第二部導論：六大支柱方法論總覽</span></span></a></li><li><a href="../part2/pillar-1-macro-literary-discourse.html" class="sidebar-nav-link"><span class="sidebar-nav-num">11</span><span><span data-lang="en">Pillar 1 · Macro-Literary &amp; Discourse</span><span data-lang="zh">支柱一 · 宏觀文學結構與語篇轉折</span></span></a></li><li><a href="../part2/pillar-2-syntax-verbal-aspect.html" class="sidebar-nav-link"><span class="sidebar-nav-num">12</span><span><span data-lang="en">Pillar 2 · Greek/Hebrew Syntax &amp; Aspect</span><span data-lang="zh">支柱二 · 原文句法、體貌與語篇凸顯</span></span></a></li><li><a href="../part2/pillar-3-intertextuality-vorlage.html" class="sidebar-nav-link"><span class="sidebar-nav-num">13</span><span><span data-lang="en">Pillar 3 · Vorlage &amp; Hays/Beale Intertextuality</span><span data-lang="zh">支柱三 · 文本鑑別、底本與正典互涉</span></span></a></li><li><a href="../part2/pillar-4-historical-comparative-horizons.html" class="sidebar-nav-link"><span class="sidebar-nav-num">14</span><span><span data-lang="en">Pillar 4 · ANE, Second Temple &amp; Greco-Roman</span><span data-lang="zh">支柱四 · 古近東、第二聖殿與希羅處境</span></span></a></li><li><a href="../part2/pillar-5-exegetical-fallacies-verification.html" class="sidebar-nav-link"><span class="sidebar-nav-num">15</span><span><span data-lang="en">Pillar 5 · Carson Fallacies &amp; Epistemic Audit</span><span data-lang="zh">支柱五 · 釋經謬誤診斷與證據檢證</span></span></a></li><li><a href="../part2/pillar-6-pericopal-theology-synthesis.html" class="sidebar-nav-link"><span class="sidebar-nav-num">16</span><span><span data-lang="en">Pillar 6 · Pericopal Theology &amp; Big Idea</span><span data-lang="zh">支柱六 · 段落神學與統一神學命題</span></span></a></li><li><a href="../part3/index.html" class="sidebar-nav-link"><span class="sidebar-nav-num">17</span><span><span data-lang="en">Part III Intro: Genre Competence</span><span data-lang="zh">第三部導論：正典文體詮釋總覽</span></span></a></li><li><a href="../part3/torah-law-and-narrative.html" class="sidebar-nav-link"><span class="sidebar-nav-num">18</span><span><span data-lang="en">Genre 1 · Torah Law &amp; Biblical Narrative</span><span data-lang="zh">文體一 · 聖約律法與聖經敘事學</span></span></a></li><li><a href="../part3/poetry-wisdom-and-prophecy.html" class="sidebar-nav-link"><span class="sidebar-nav-num">19</span><span><span data-lang="en">Genre 2 · Poetry, Wisdom &amp; Prophecy</span><span data-lang="zh">文體二 · 詩歌、智慧文學與先知神諭</span></span></a></li><li><a href="../part3/epistles-rhetoric-and-apocalyptic.html" class="sidebar-nav-link"><span class="sidebar-nav-num">20</span><span><span data-lang="en">Genre 3 · Epistles, Rhetoric &amp; Apocalyptic</span><span data-lang="zh">文體三 · 新約書信修辭與啟示文學</span></span></a></li><li><a href="../part4/index.html" class="sidebar-nav-link"><span class="sidebar-nav-num">21</span><span><span data-lang="en">Part IV Intro: Digital Humanities</span><span data-lang="zh">第四部導論：數位人文導論總覽</span></span></a></li><li><a href="../part4/ch1-ai-foundations-vectors.html" class="sidebar-nav-link"><span class="sidebar-nav-num">22</span><span><span data-lang="en">IV.1 · AI Foundations, LLMs &amp; Vectors</span><span data-lang="zh">IV.1 · AI 基礎、大型語言模型與向量空間</span></span></a></li><li><a href="../part4/ch2-agents-tools-react.html" class="sidebar-nav-link"><span class="sidebar-nav-num">23</span><span><span data-lang="en">IV.2 · Agents, Tools &amp; the ReAct Loop</span><span data-lang="zh">IV.2 · AI 代理、工具呼叫與 ReAct 循環</span></span></a></li><li><a href="../part4/ch3-agent-skills-methodology.html" class="sidebar-nav-link"><span class="sidebar-nav-num">24</span><span><span data-lang="en">IV.3 · Encoding Method as Agent Skills</span><span data-lang="zh">IV.3 · 將釋經方法論編碼為代理技能</span></span></a></li><li><a href="../part4/ch4-digital-corpora-knowledge-graphs.html" class="sidebar-nav-link"><span class="sidebar-nav-num">25</span><span><span data-lang="en">IV.4 · Digital Corpora &amp; Knowledge Graphs</span><span data-lang="zh">IV.4 · 數位原典標註與知識圖譜建構</span></span></a></li><li><a href="../part4/ch5-computational-text-analysis.html" class="sidebar-nav-link"><span class="sidebar-nav-num">26</span><span><span data-lang="en">IV.5 · Computational Text Analysis</span><span data-lang="zh">IV.5 · 計算文本分析（KWIC/搭配/對勘）</span></span></a></li><li><a href="../part4/ch6-multi-agent-peer-review.html" class="sidebar-nav-link"><span class="sidebar-nav-num">27</span><span><span data-lang="en">IV.6 · Multi-Agent Research &amp; Peer Review</span><span data-lang="zh">IV.6 · 多代理協作研究與自動同儕審查</span></span></a></li><li><a href="../part5/index.html" class="sidebar-nav-link"><span class="sidebar-nav-num">28</span><span><span data-lang="en">Part V Intro: Digital Hermeneutics</span><span data-lang="zh">第五部導論：數位詮釋學總覽</span></span></a></li><li><a href="../part5/ch1-epistemic-crisis-adoption.html" class="sidebar-nav-link"><span class="sidebar-nav-num">29</span><span><span data-lang="en">V.1 · Epistemic Crisis &amp; 5 Adoption Stages</span><span data-lang="zh">V.1 · 認識論危機與 AI 採用五階演進</span></span></a></li><li><a href="../part5/ch2-two-hands-llm-wiki.html" class="sidebar-nav-link"><span class="sidebar-nav-num">30</span><span><span data-lang="en">V.2 · Two Hands &amp; 6-Tier LLM Wiki (L0–L5)</span><span data-lang="zh">V.2 · 雙手一心與六層複利 LLM 維基</span></span></a></li><li><a href="../part5/ch3-disciplinary-council-carson-gate.html" class="sidebar-nav-link"><span class="sidebar-nav-num">31</span><span><span data-lang="en">V.3 · 12+1 Council &amp; Carson Integrity Gate</span><span data-lang="zh">V.3 · 12+1 學科議會與卡森誠信閘門</span></span></a></li><li><a href="../part5/ch4-evidentiary-engine-swarm.html" class="sidebar-nav-link"><span class="sidebar-nav-num">32</span><span><span data-lang="en">V.4 · Evidentiary Engine &amp; 10-Role Swarm</span><span data-lang="zh">V.4 · 原典證據引擎與十角自主蜂群</span></span></a></li><li><a href="../part5/ch5-floor-scoring-downstream-scaling.html" class="sidebar-nav-link active"><span class="sidebar-nav-num">33</span><span><span data-lang="en">V.5 · Floor Scoring, Downstream &amp; Scaling</span><span data-lang="zh">V.5 · 硬底線評分、下游應用與全正典擴展</span></span></a></li><li><a href="../dictionary.html" class="sidebar-nav-link"><span class="sidebar-nav-num">34</span><span><span data-lang="en">Dictionary of Biblical &amp; Digital Hermeneutics</span><span data-lang="zh">聖經與數位詮釋學雙語詞典</span></span></a></li>
+      </ul>
+    </aside>
+
+    <main class="reader-main-column">
+      <article id="sec-01-hard-floor-rule" class="bento-section-card">
+        <div class="bento-card-index">
+          <span data-lang="en">01 · QUALITY VERIFICATION</span>
+          <span data-lang="zh">01 · 確定性品質驗證</span>
+        </div>
+        <h2 class="bento-section-title">
+          <span data-lang="en">The Deterministic Hard Floor Cap Rule & Matt 2:13–15 Pilot Jump (17.1 → 97.0)</span>
+          <span data-lang="zh">確定性硬底線封頂規則與太 2:13–15 試點實證躍升（17.1 → 97.0）</span>
+        </h2>
+        <div class="prose-content" data-lang="en"><p>A chronic hazard in LLM-as-a-Judge pipelines is <strong>grading inflation</strong>: generative models routinely award 90+ scores to eloquent yet shallow prose lacking Greek/Hebrew tokens or explicit fallacy audits. DHF defeats this through the <span class="gloss-term" data-term="hard-floor-rule">Deterministic Hard Floor Cap Rule</span>: if an automated AST/regex scanner detects objective evidentiary marker density below <code>0.50</code> on any pillar, that pillar's score is <strong>hard-capped at 40% of its maximum weight</strong>—regardless of how generous the qualitative rubric was.<a href="#fn-1" id="fnref-1" class="fn-pill" data-fn="1">01</a></p>
+                    <p>Experiment with the simulator below—switch between the <strong>Matt 2:13–15 Baseline (17.1)</strong>, an <strong>Inflated LLM Prose Draft</strong> (where high qualitative scores are immediately crushed by floor caps), and the <strong>Matt 2:13–15 Gold Standard (97.0)</strong>, or drag any pillar's marker density below 0.50 to see the cap trigger live.</p>
+                    </div>
+        <div class="prose-content" data-lang="zh"><p>以 LLM 擔任評審時最常見的陷阱在於<strong>評分膨脹</strong>：生成式模型常對文筆華麗卻缺乏希臘／希伯來原文或謬誤審計的淺層散文給予 90 分以上高評價。DHF 透過<span class="gloss-term" data-term="hard-floor-rule">確定性硬底線封頂規則</span>徹底根治此弊病：凡自動 AST／正則掃描器測得任一支柱的客觀證據標記密度低於 <code>0.50</code>，無論質性評分多高，該支柱得分皆<strong>強制封頂於滿分權重的 40%</strong>。<a href="#fn-1" id="fnref-1" class="fn-pill" data-fn="1">01</a></p>
+                    <p>請操作下方互動模擬器：自由切換<strong>太 2:13–15 基線（17.1）</strong>、<strong>膨脹散文草稿（遭硬底線攔截）</strong>與<strong>太 2:13–15 金標（97.0）</strong>，或拖曳任一支柱的 AST 密度滑桿至 0.50 以下，即時觀察封頂機制如何啟動。</p>
+                    </div>
+        <div id="lab-floor-scorer" class="interactive-lab"></div>
+      </article>
+      <article id="sec-02-downstream-applications" class="bento-section-card">
+        <div class="bento-card-index">
+          <span data-lang="en">02 · READ-ONLY WIKIREADER LAYER</span>
+          <span data-lang="zh">02 · 唯讀下游生成層</span>
+        </div>
+        <h2 class="bento-section-title">
+          <span data-lang="en">Decoupling Objective Academic Exegesis from Four Downstream Pipelines</span>
+          <span data-lang="zh">上游學術中立、下游四維解耦之應用生態系</span>
+        </h2>
+        <div class="prose-content" data-lang="en"><p>A foundational architectural insight of DHF is that <strong>upstream exegesis must remain 100% academic, format-neutral, and objective</strong>. Downstream teaching, preaching, doctoral writing, and book reviewing run as independent agent skills consuming verified L1–L5 nodes through a shared read-only <code>WikiReader</code> module (<code>council/wiki_reader.py</code>):<a href="#fn-2" id="fnref-2" class="fn-pill" data-fn="2">02</a></p>
+                    <table>
+                      <thead><tr><th>Downstream Agent</th><th>Primary Target</th><th>Methodological Specification</th></tr></thead>
+                      <tbody>
+                        <tr><td><strong>Pedagogical Curriculum Agent</strong></td><td>Small-group inductive Bible studies</td><td>Generates 4-step Logic Flow curriculum (Hook → Observation → Interpretation → Application) with automated Friction Testing.</td></tr>
+                        <tr><td><strong>Homiletical Manuscript Agent</strong></td><td>Expository teaching &amp; sermons</td><td>Drafts 4,000–5,000 word expository manuscripts encoding Fallen Condition Focus (FCF) and a multi-level application matrix.</td></tr>
+                        <tr><td><strong>Academic Thesis Agent</strong></td><td>Peer-reviewed articles &amp; thesis chapters</td><td>Transforms certified <code>[DISPUTED]</code> nodes from L5 into 8,000–12,000 word doctoral chapters with verified Turabian/SBL citations.</td></tr>
+                        <tr><td><strong>Monograph Review Agent</strong></td><td>Scholarly book reviews</td><td>Evaluates academic monographs adhering strictly to 50% substantive summary and 50% critical engagement.</td></tr>
+                      </tbody>
+                    </table></div>
+        <div class="prose-content" data-lang="zh"><p>DHF 的一項關鍵架構洞察在於：<strong>上游釋經必須維持百分之百的學術客觀性與格式中立</strong>。凡涉及教牧、教學、論文或書評之產出，皆透過共享唯讀引擎 <code>WikiReader</code>（<code>council/wiki_reader.py</code>）讀取已驗證的 L1–L5 節點，並由四組獨立解耦的下游技能執行：<a href="#fn-2" id="fnref-2" class="fn-pill" data-fn="2">02</a></p>
+                    <table>
+                      <thead><tr><th>下游應用代理</th><th>目標受眾與場景</th><th>方法論規格與輸出標準</th></tr></thead>
+                      <tbody>
+                        <tr><td><strong>查經教案代理</strong></td><td>小組歸納式查經教學</td><td>產出四步閉環查經教案（導入 → 觀察 → 解釋 → 應用）並內建自動張力檢驗（Friction Test）。</td></tr>
+                        <tr><td><strong>講道稿件代理</strong></td><td>釋經講道與聖經教導</td><td>撰寫 4,000–5,000 字完整釋經講章，內建墮落處境焦點（FCF）與多層次生命應用矩陣。</td></tr>
+                        <tr><td><strong>學術論文代理</strong></td><td>同儕審查期刊與學位論文</td><td>將 L5 研究缺口登錄表中經認證之 <code>[DISPUTED]</code> 節點轉化為 8,000–12,000 字博士級論文章節。</td></tr>
+                        <tr><td><strong>專著書評代理</strong></td><td>學術期刊與神學院書評</td><td>嚴格依循 50% 實質內容綜述與 50% 批判性學術對話比例評估聖經與神學專著。</td></tr>
+                      </tbody>
+                    </table></div>
+      </article>
+      <article id="sec-03-whole-canon-scaling" class="bento-section-card">
+        <div class="bento-card-index">
+          <span data-lang="en">03 · CANONICAL HORIZON</span>
+          <span data-lang="zh">03 · 全正典擴展階段</span>
+        </div>
+        <h2 class="bento-section-title">
+          <span data-lang="en">Scaling Verifiable Compounding Exegesis Across All 66 Biblical Books</span>
+          <span data-lang="zh">邁向全本 66 卷聖經之多階段語料擴展藍圖</span>
+        </h2>
+        <div class="prose-content" data-lang="en"><p>Anchored by <strong>4,627 total vault nodes</strong>, <strong>750+ active canonical L3 commentaries</strong>, <strong>5,933 verified claim tags</strong>, and <strong>100% passing pre-flight invariants</strong>, DHF expands systematically across canonical genres:<a href="#fn-3" id="fnref-3" class="fn-pill" data-fn="3">03</a></p>
+                    <table>
+                      <thead><tr><th>Expansion Wave</th><th>Canonical Scope</th><th>Genre &amp; Methodological Focus</th></tr></thead>
+                      <tbody>
+                        <tr><td><strong>Benchmark Core (Completed)</strong></td><td>Genesis, Psalms, Matthew, Luke-Acts, Romans</td><td>Torah, Psalter, Synoptic Gospel, Historiography, Pauline Epistolary.</td></tr>
+                        <tr><td><strong>Wave 1: Johannine &amp; Major Epistles</strong></td><td>John, Revelation, Galatians, Corinthians, Ephesians</td><td>Johannine theology, apocalyptic discourse, early Christian polemics.</td></tr>
+                        <tr><td><strong>Wave 2: Pentateuch &amp; Wisdom</strong></td><td>Exodus, Leviticus, Numbers, Deuteronomy, Job</td><td>Covenant legal codes, tabernacle topology, ancient wisdom dialogue.</td></tr>
+                        <tr><td><strong>Wave 3 &amp; 4: Prophets &amp; History</strong></td><td>Major &amp; Minor Prophets, Hebrews, General Epistles</td><td>Prophetic oracles, redemptive-historical escalation, general epistles.</td></tr>
+                      </tbody>
+                    </table></div>
+        <div class="prose-content" data-lang="zh"><p>立基於現有 <strong>4,627 個知識庫節點</strong>、<strong>750+ 篇活躍 L3 正典註釋</strong>、<strong>5,933 則已驗證主張標籤</strong>與 <strong>100% 通過之起飛前不變量檢測</strong>，DHF 依正典文體分波推進至全本 66 卷聖經：<a href="#fn-3" id="fnref-3" class="fn-pill" data-fn="3">03</a></p>
+                    <table>
+                      <thead><tr><th>擴展波段</th><th>涵蓋正典書卷</th><th>文體與方法論焦點</th></tr></thead>
+                      <tbody>
+                        <tr><td><strong>基準核心（已完成）</strong></td><td>創世記、詩篇、馬太福音、路加—使徒行傳、羅馬書</td><td>妥拉敘事、詩篇、符類福音、史傳文學與保羅書信。</td></tr>
+                        <tr><td><strong>第一波：約翰著作與主要書信</strong></td><td>約翰福音、啟示錄、加拉太書、哥林多前後書、以弗所書</td><td>約翰神學、啟示話語與初期教會護教論辯。</td></tr>
+                        <tr><td><strong>第二波：摩西五經與智慧文學</strong></td><td>出埃及記、利未記、民數記、申命記、約伯記</td><td>聖約律法典章、會幕神學拓撲與古代智慧對話。</td></tr>
+                        <tr><td><strong>第三、四波：先知書與歷史／普通書信</strong></td><td>大小先知書、希伯來書、普通書信</td><td>先知神諭、救贖歷史遞進與流散教會勸勉書信。</td></tr>
+                      </tbody>
+                    </table></div>
+      </article>
+
+      <!-- Triple-Layer Bento Footnote Apparatus Drawer -->
+      <section id="footnotes-apparatus" class="footnotes-bento-drawer" aria-label="Academic Footnotes">
+        <div class="footnotes-drawer-header">
+          <div>
+            <div class="bento-card-index" style="margin-bottom: 0.35rem;">
+              <span data-lang="en">CRITICAL APPARATUS · SBL HANDBOOK OF STYLE (2ND ED.)</span>
+              <span data-lang="zh">學術考據與文獻出處 · SBL 第 2 版／Turabian 第 8 版規範</span>
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: var(--ink-primary); margin: 0;">
+              <span data-lang="en">Chapter Footnotes &amp; Bibliographic Citations</span>
+              <span data-lang="zh">本章學術腳註與書目出處一覽</span>
+              <span id="fn-visible-count" style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--emerald-accent); margin-left: 0.6rem;">3 / 3</span>
+            </h3>
+          </div>
+          <input type="search" id="fn-search-input" class="fn-search-input" placeholder="Filter SBL footnotes by scholar, work, or topic...">
+        </div>
+
+        <ol class="footnotes-grid">
+        <li id="fn-1" class="footnote-card-item">
+          <span class="fn-card-num">[1]</span>
+          <div class="fn-text">
+            <span data-lang="en">Digital Hermeneutics Framework Whitepaper, Section 10 ('Deterministic Floor Scorer &amp; The Hard Floor Rule'): PASS requires Total ≥ 85.0, every Pillar ≥ 50% weight, and zero active floor caps.</span>
+            <span data-lang="zh">《數位詮釋學體系白皮書》第 10 節〈確定性硬底線評分器與封頂規則〉：通過金標須總分 ≥ 85.0、每支柱 ≥ 50% 且零封頂。</span>
+            <a href="#fnref-1" class="fn-back-link" data-fn-back="1" title="Return to text">↩</a>
+          </div>
+        </li>
+        <li id="fn-2" class="footnote-card-item">
+          <span class="fn-card-num">[2]</span>
+          <div class="fn-text">
+            <span data-lang="en">Digital Hermeneutics Framework Whitepaper, Section 11 ('Decoupled Downstream Generation Layer' via <code>council/wiki_reader.py</code>).</span>
+            <span data-lang="zh">《數位詮釋學體系白皮書》第 11 節〈解耦下游生成層〉。</span>
+            <a href="#fnref-2" class="fn-back-link" data-fn-back="2" title="Return to text">↩</a>
+          </div>
+        </li>
+        <li id="fn-3" class="footnote-card-item">
+          <span class="fn-card-num">[3]</span>
+          <div class="fn-text">
+            <span data-lang="en">Digital Hermeneutics Framework Whitepaper, Section 12 ('Whole-Canon Scaling &amp; Multi-Phase Roadmap').</span>
+            <span data-lang="zh">《數位詮釋學體系白皮書》第 12 節〈全正典擴展與多階段路線圖〉。</span>
+            <a href="#fnref-3" class="fn-back-link" data-fn-back="3" title="Return to text">↩</a>
+          </div>
+        </li>
+        </ol>
+      </section>
+    </main>
+  </div>
+
+  <!-- Full-Width Bottom Dark Obsidian Synthesis Banner -->
+  <div style="padding: 0 1.75rem;">
+    <section class="dark-synthesis-banner">
+      <div style="font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: #7BB39C; margin-bottom: 0.85rem;">
+        <span data-lang="en">COMPENDIUM COMPLETE · REFERENCE LAYER</span>
+        <span data-lang="zh">第五部總結 · 前往全典工具書</span>
+      </div>
+      <h2 class="dark-banner-headline">
+        <span data-lang="en">Explore the Searchable <span class="tone-muted">Dictionary of Biblical &amp; Digital Hermeneutics.</span></span>
+        <span data-lang="zh">檢索雙語互動式<span class="tone-muted">《聖經與數位詮釋學詞典》。</span></span>
+      </h2>
+      <p class="dark-banner-body">
+        <span data-lang="en">Review all 36 core concepts spanning classical hermeneutics, original-language philology, computational text analysis, and DHF multi-agent engineering in one searchable bilingual reference.</span>
+        <span data-lang="zh">在一站式雙語檢索詞典中快速查閱橫跨古典釋經、原文語文學、計算文本分析與 DHF 多代理工程的 36 個核心術語。</span>
+      </p>
+      <a href="../dictionary.html" class="btn-pill-white">
+        <span data-lang="en">Open the Bilingual Dictionary →</span>
+        <span data-lang="zh">開啟聖經與數位詮釋學詞典 →</span>
+      </a>
+    </section>
+  </div>
+
+  <script src="../assets/js/glossary-data.js"></script>
+  <script src="../assets/js/dh-widgets.js"></script>
+  <script src="../assets/js/handbook.js"></script>
+</body>
+</html>
