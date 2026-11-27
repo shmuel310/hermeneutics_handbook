@@ -1033,25 +1033,88 @@ body[data-active-lang="zh"] [data-lang="en"] {
    (100% Native Halcyon Editorial-Bento Tokens)
    ========================================================================== */
 
-/* Compact Pill Nav Tuning for 5 Parts + Dictionary */
+/* Global Centered Pill Nav Tuning for 5 Parts + Dictionary (EN & zh-TW) */
+.pill-nav-wrapper {
+  padding: 0 1rem;
+}
+
 .halcyon-pill-nav {
-  gap: 0.55rem;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0.42rem 0.6rem 0.42rem 1.05rem;
+  display: grid;
+  grid-template-columns: minmax(135px, 1fr) auto minmax(185px, 1fr);
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.brand-link {
+  justify-self: start;
+  flex-shrink: 0;
 }
 
 .nav-center-links {
-  gap: 0.12rem;
+  justify-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 0.1rem;
+  min-width: 0;
 }
 
 .nav-item-link {
-  padding: 0.42rem 0.62rem;
-  font-size: 0.78rem;
+  padding: 0.38rem 0.58rem;
+  font-size: 0.77rem;
+  line-height: 1.25;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .nav-right-actions {
-  display: flex;
+  justify-self: end;
+  display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
+  justify-content: flex-end;
+  gap: 0.4rem;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.lang-pill-btn {
+  padding: 0.38rem 0.76rem;
+  font-size: 0.74rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.drawer-pill-btn {
+  padding: 0.38rem 0.68rem;
+  font-size: 0.74rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1240px) {
+  .halcyon-pill-nav {
+    grid-template-columns: auto 1fr auto;
+    gap: 0.45rem;
+  }
+  .nav-item-link {
+    padding: 0.35rem 0.44rem;
+    font-size: 0.73rem;
+  }
+}
+
+@media (max-width: 980px) {
+  .halcyon-pill-nav {
+    display: flex;
+    justify-content: space-between;
+  }
+  .nav-center-links {
+    display: none;
+  }
 }
 
 .drawer-pill-btn {
