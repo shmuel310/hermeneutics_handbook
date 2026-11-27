@@ -166,8 +166,8 @@
           <span data-lang="zh">開始閱讀專章內容 ↓</span>
         </a>
         <a href="#footnotes-apparatus" class="btn-pill-light">
-          <span data-lang="en">2 SBL Footnotes</span>
-          <span data-lang="zh">2 則學術腳註檢索</span>
+          <span data-lang="en">7 SBL Footnotes</span>
+          <span data-lang="zh">7 則學術腳註檢索</span>
         </a>
       </div>
     </div>
@@ -343,7 +343,7 @@
         </h2>
         <div class="prose-content" data-lang="en">
           <p>Mature agentic systems reject one-size-fits-all orchestration in favor of <strong>context-centric decomposition</strong>—dividing work by what context each specialist requires rather than merely by task label—and selecting the simplest multi-agent topology that fits the problem.<a href="#fn-3" id="fnref-3" class="fn-pill" data-fn="3">03</a> DHF maps Anthropic's five canonical coordination patterns directly onto biblical research workflows:</p>
-          <div class="table-scroll-wrapper"><table class="scholarly-table">
+          <table>
             <thead><tr><th>Coordination Pattern</th><th>Structural Mechanism</th><th>DHF Biblical Hermeneutics Deployment</th></tr></thead>
             <tbody>
               <tr><td><strong>Generator–Verifier</strong></td><td>Explicit separation between synthesis and adversarial evaluation criteria.</td><td>Stage 2.5 Carson Integrity Gate, Deterministic AST Floor Scorer, and Voice 13 Devil's Advocate audits.</td></tr>
@@ -352,7 +352,7 @@
               <tr><td><strong>Message Bus</strong></td><td>Event-driven publish/subscribe layer decoupling growing tool ecosystems.</td><td>Stateless 3-hour cron triggers, quota guards, and downstream webhook/Git Sync publication pipelines.</td></tr>
               <tr><td><strong>Shared State</strong></td><td>Collaborative research where agents build incrementally on a common persistent artifact.</td><td>The 6-tier compounding LLM Wiki (L0–L5) and L5 Research Gap Registry.</td></tr>
             </tbody>
-          </table></div>
+          </table>
           <p>Two engineering disciplines prevent multi-agent bloat and citation decay across these patterns:</p>
           <ul>
             <li><strong>Harness Engineering &amp; Stage 0 Dynamic Routing:</strong> Every component in an agent harness encodes an assumption about what a model cannot reliably verify alone; as foundation models improve, teams must continually stress-test and simplify harness scaffolding.<a href="#fn-4" id="fnref-4" class="fn-pill" data-fn="4">04</a> To mitigate the <em>Orchestration Tax</em> of invoking 13 parallel experts on every query, DHF introduces a lightweight <strong>Stage 0 Router Classifier</strong> (~1s latency) that inspects literary genre and scholarly tension to select <em>Quick Mode</em> (3 experts), <em>Standard Mode</em> (5–7 experts), or <em>Full Council Mode</em> (all 13 experts), cutting token overhead by 60–80% without sacrificing depth on disputed cruxes.<a href="#fn-5" id="fnref-5" class="fn-pill" data-fn="5">05</a></li>
@@ -361,7 +361,7 @@
         </div>
         <div class="prose-content" data-lang="zh">
           <p>成熟的多代理系統摒棄一體適用的編排方式，轉而採用<strong>以語境為中心的任務拆解（Context-Centric Decomposition）</strong>——依據各專家所需上下文邊界分工，並優先選用最簡潔且切合問題的協作拓撲。<a href="#fn-3" id="fnref-3-zh" class="fn-pill" data-fn="3">03</a> DHF 將 Anthropic 歸納的五種標準多代理協作模式精準對應至聖經研究流程：</p>
-          <div class="table-scroll-wrapper"><table class="scholarly-table">
+          <table>
             <thead><tr><th>協作模式</th><th>結構機制</th><th>DHF 聖經詮釋學實作對應</th></tr></thead>
             <tbody>
               <tr><td><strong>生成—驗證者（Generator–Verifier）</strong></td><td>將內容生成與明確的對抗式檢核標準分離。</td><td>階段 2.5 卡森誠信閘門、確定性 AST 硬底線評分器與第十三聲音審計。</td></tr>
@@ -370,7 +370,7 @@
               <tr><td><strong>訊息匯流排（Message Bus）</strong></td><td>事件驅動之發布／訂閱層，解耦不斷擴張的工具生態。</td><td>每 3 小時無狀態排程觸發、配額閘門與下游 Git Sync 自動發布管線。</td></tr>
               <tr><td><strong>共享狀態（Shared State）</strong></td><td>多代理於共同持久載體上協作累積研究成果。</td><td>L0 至 L5 六層複利 LLM 維基與 L5 學術研究缺口登錄表。</td></tr>
             </tbody>
-          </table></div>
+          </table>
           <p>兩項核心工程紀律進一步防止多代理膨脹與引註失真：</p>
           <ul>
             <li><strong>框架工程（Harness Engineering）與階段零動態路由：</strong>代理運行框架中的每個元件皆編碼了資深研究者的驗證判斷；隨著底層模型演進，團隊必須持續壓力測試並精簡不必要的腳手架。<a href="#fn-4" id="fnref-4-zh" class="fn-pill" data-fn="4">04</a> 為緩解每次查詢皆啟動 13 位專家的<em>編排開銷（Orchestration Tax）</em>，DHF 引入輕量級<strong>階段零路由分類器（Stage 0 Router）</strong>（約 1 秒回應），依據文體與爭議熱點動態選擇<em>快速模式</em>（3 位）、<em>標準模式</em>（5–7 位）或<em>全域模式</em>（13 位），在保留深度研究能力的同時降低 60–80% Token 消耗。<a href="#fn-5" id="fnref-5-zh" class="fn-pill" data-fn="5">05</a></li>
@@ -390,7 +390,7 @@
         </h2>
         <div class="prose-content" data-lang="en">
           <p>Because DHF's three foundational pillars—local-first Obsidian Markdown vaults, deterministic Python verification gates, and multi-stage scholarly debate—are strictly <strong>model-agnostic</strong>, researchers can deploy the full framework across two interoperable agentic IDE stacks:<a href="#fn-5" class="fn-pill" data-fn="5">05</a></p>
-          <div class="table-scroll-wrapper"><table class="scholarly-table">
+          <table>
             <thead><tr><th>Architectural Layer</th><th>Path A · Open MCP Stack (Claude Code / Cursor)</th><th>Path B · Google Antigravity + ADK Stack (No-Claude Path)</th></tr></thead>
             <tbody>
               <tr><td><strong>Agentic IDE &amp; Runtime</strong></td><td>Claude Code / Cursor orchestrating local CLI tools, Git diffs, and isolated subagent loops.</td><td><a href="https://antigravity.google/" target="_blank" rel="noopener">Google Antigravity</a> (VS Code–based agent-first IDE) where agents autonomously plan, build, execute Jupyter notebooks, and test workflows.<a href="#fn-7" id="fnref-7" class="fn-pill" data-fn="7">07</a></td></tr>
@@ -398,12 +398,12 @@
               <tr><td><strong>Model Tiering &amp; Routing</strong></td><td>Multi-model OpenRouter / Claude Opus &amp; Sonnet council with explicit persona skills.</td><td>Gemini 2.0 Flash (Stage 0 Router) + Gemini 2.5 Flash/Pro (parallel specialists &amp; Chairman synthesis) leveraging 1M-token context windows.</td></tr>
               <tr><td><strong>Source-Grounded RAG</strong></td><td>Local <code>vault-search</code> semantic index + Zotero MCP bibliographic verification.</td><td><strong>NotebookLM</strong> paired with Antigravity: source-locked RAG over curated theological PDFs serving both Stage 1 retrieval and Stage 2.5 page-locator verification.<a href="#fn-7" class="fn-pill" data-fn="7">07</a></td></tr>
             </tbody>
-          </table></div>
+          </table>
           <p>Pairing an agentic IDE like <strong>Google Antigravity</strong> with <strong>NotebookLM</strong> closes the loop between computational execution and strict textual grounding: Antigravity agents automate corpus parsing, script generation, and wiki maintenance, while NotebookLM anchors every exegetical claim strictly inside the scholar's curated primary PDFs—eliminating ungrounded web drift.<a href="#fn-7" class="fn-pill" data-fn="7">07</a></p>
         </div>
         <div class="prose-content" data-lang="zh">
           <p>由於 DHF 的三大基石——本地優先的 Obsidian Markdown 知識庫、確定性 Python 驗證閘門與多階段學術辯論管線——本質上完全<strong>與特定模型無關（Model-Agnostic）</strong>，研究者可依自身環境於兩條互通的代理型 IDE 技術路線間自由部署：<a href="#fn-5" class="fn-pill" data-fn="5">05</a></p>
-          <div class="table-scroll-wrapper"><table class="scholarly-table">
+          <table>
             <thead><tr><th>架構層級</th><th>路徑 A · 開放 MCP 技術棧（Claude Code／Cursor）</th><th>路徑 B · Google Antigravity + ADK 技術棧（無 Claude 路徑）</th></tr></thead>
             <tbody>
               <tr><td><strong>代理型 IDE 與執行環境</strong></td><td>以 Claude Code／Cursor 編排本地 CLI 工具、Git 差異審查與隔離子代理迴圈。</td><td>以基於 VS Code 的代理原生平台 <a href="https://antigravity.google/" target="_blank" rel="noopener">Google Antigravity</a> 管理多代理自主規劃、執行 Jupyter 筆記本與自動化測試。<a href="#fn-7" id="fnref-7-zh" class="fn-pill" data-fn="7">07</a></td></tr>
@@ -411,7 +411,7 @@
               <tr><td><strong>模型分級與路由</strong></td><td>多模型 OpenRouter／Claude Opus 與 Sonnet 議會搭配模組化人格技能檔。</td><td>Gemini 2.0 Flash（階段零路由）＋ Gemini 2.5 Flash／Pro（平行專家與議長綜合），善用百萬級 Token 長上下文視窗。</td></tr>
               <tr><td><strong>原典鎖定檢索（RAG）</strong></td><td>本地 <code>vault-search</code> 語義索引＋ Zotero MCP 書目核驗。</td><td><strong>NotebookLM</strong> 深度聯動 Antigravity：鎖定策展神學 PDF 書庫，同時承擔第一階段引文檢索與階段 2.5 精確頁碼誠信核查。<a href="#fn-7" class="fn-pill" data-fn="7">07</a></td></tr>
             </tbody>
-          </table></div>
+          </table>
           <p>將 <strong>Google Antigravity</strong> 等代理型 IDE 與 <strong>NotebookLM</strong> 雙劍合璧，得以打通「自動化工程執行」與「嚴格原典溯源」之間的最後一哩路：Antigravity 代理負責語料剖析、腳本驗證與維基維護，而 NotebookLM 則將每一項釋經主張嚴密鎖定於學者策展的一級 PDF 文獻之內，根絕網路幻覺漂移。<a href="#fn-7" class="fn-pill" data-fn="7">07</a></p>
         </div>
       </article>

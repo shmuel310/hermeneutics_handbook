@@ -166,8 +166,8 @@
           <span data-lang="zh">開始閱讀專章內容 ↓</span>
         </a>
         <a href="#footnotes-apparatus" class="btn-pill-light">
-          <span data-lang="en">3 SBL Footnotes</span>
-          <span data-lang="zh">3 則學術腳註檢索</span>
+          <span data-lang="en">7 SBL Footnotes</span>
+          <span data-lang="zh">7 則學術腳註檢索</span>
         </a>
       </div>
     </div>
@@ -384,7 +384,7 @@ provenance:
             <li><strong>Out-of-Band Memory "Dreaming" (Asynchronous Consolidation):</strong> Adopting the decoupled <em>Dreaming</em> harness pattern introduced for managed multi-agent systems, a separate batch consolidation process runs asynchronously off the hot path (nightly or post-session). It audits cross-session transcripts across multiple specialist agents, identifies recurring tool failures or stale entries, deduplicates overlapping notes, backfills missing dates/identifiers, and produces a cleaner verified memory snapshot—separating <em>memory quality</em> from <em>live task latency</em>.<a href="#fn-6" class="fn-pill" data-fn="6">06</a></li>
             <li><strong>Knowledge Provenance Scoring &amp; Lint Entropy Detection:</strong> Every wiki entry records a numeric <code>source_reliability_score</code> and Zotero/corpus verification keys in its frontmatter so automated Lint passes can detect "implicit authority creep" whenever an AI-synthesized claim (0.6) or single-agent speculation (0.4) is cited as if it were an immutable primary source (1.0).<a href="#fn-7" id="fnref-7" class="fn-pill" data-fn="7">07</a></li>
           </ul>
-          <div class="table-scroll-wrapper"><table class="scholarly-table">
+          <table>
             <thead><tr><th>Source Tier</th><th>Reliability Score</th><th>Ingestion &amp; Governance Rule</th></tr></thead>
             <tbody>
               <tr><td><strong>Immutable Primary / Raw Source PDFs</strong></td><td><code>1.0</code></td><td>Ground truth in <code>raw/</code>; read-only for agents; verified via Zotero / Sefaria / OpenGNT.</td></tr>
@@ -393,7 +393,7 @@ provenance:
               <tr><td><strong>Multi-Agent Council Consensus</strong></td><td><code>0.6</code></td><td>Eligible for wiki write-back only after Stage 2.5 Gate pass; tagged with <code>council_session_id</code>.</td></tr>
               <tr><td><strong>Single-Agent Speculative Hypothesis</strong></td><td><code>0.4</code></td><td>Forbidden as settled fact; must carry warning callout and route to <code>REVIEW_QUEUE.md</code> if repeatedly cited.</td></tr>
             </tbody>
-          </table></div>
+          </table>
           <p>Whenever Voice 13 raises an unanswered structural challenge, two disciplinary schools record an irreconcilable methodological clash, or Lint flags an entropy warning, the item is routed to <code>wiki/debates/REVIEW_QUEUE.md</code>—our <strong>Human-in-the-Loop Sentinel</strong>—preserving human scholars as the final arbiters of interpretive boundaries.<a href="#fn-7" class="fn-pill" data-fn="7">07</a></p>
         </div>
         <div class="prose-content" data-lang="zh">
@@ -402,7 +402,7 @@ provenance:
             <li><strong>帶外記憶「作夢精煉（Out-of-Band Dreaming）」：</strong>借鏡託管多代理系統的解耦精煉模式，系統於熱路徑（Hot Path）之外（如每晚或會話結束後）非同步啟動獨立的批次精煉框架（Dreaming Harness），掃描跨會話、跨專家的完整逐字紀錄，辨識重複的工具失敗與過時條目、合併重複筆記、補全日期與識別碼，並輸出經核驗的記憶快照——使<em>記憶品質優化</em>與<em>即時任務延遲</em>徹底分離。<a href="#fn-6" class="fn-pill" data-fn="6">06</a></li>
             <li><strong>知識血緣可信度評分與 Lint 熵增偵測：</strong>每筆維基條目皆於標頭記錄數值化的 <code>source_reliability_score</code> 與書目核驗鍵值；定期 Lint 檢查會自動偵測「隱性權威漂移」——防止 AI 辯論合成（0.6）或單一專家推測（0.4）在反覆引用中被偷渡為不可變原典（1.0）。<a href="#fn-7" id="fnref-7-zh" class="fn-pill" data-fn="7">07</a></li>
           </ul>
-          <div class="table-scroll-wrapper"><table class="scholarly-table">
+          <table>
             <thead><tr><th>來源層級</th><th>可信度評分</th><th>攝入與知識治理規則</th></tr></thead>
             <tbody>
               <tr><td><strong>不可變一級原典／原始 PDF</strong></td><td><code>1.0</code></td><td>存於唯讀 <code>raw/</code> 層，作為真相根基，經 Zotero／Sefaria／OpenGNT 核驗。</td></tr>
@@ -411,7 +411,7 @@ provenance:
               <tr><td><strong>多代理議會共識合成</strong></td><td><code>0.6</code></td><td>僅於通過階段 2.5 誠信閘門後方可回寫維基，並綁定 <code>council_session_id</code>。</td></tr>
               <tr><td><strong>單一專家推測性假說</strong></td><td><code>0.4</code></td><td>嚴禁寫作定論，須附警示標記；若被反覆引用則強制升級至 <code>REVIEW_QUEUE.md</code>。</td></tr>
             </tbody>
-          </table></div>
+          </table>
           <p>凡第十三聲音提出議長未能充分回應的結構質疑、兩大學派出現根本立場衝突，或 Lint 觸發熵增警示時，系統均將條目匯入 <code>wiki/debates/REVIEW_QUEUE.md</code>——即<strong>人類專家哨兵機制（Human-in-the-Loop Sentinel）</strong>——由人類學者承擔最終的邊界審閱與裁決。<a href="#fn-7" class="fn-pill" data-fn="7">07</a></p>
         </div>
       </article>
